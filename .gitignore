@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.engine
+data/*.mp4
+.vscode/
