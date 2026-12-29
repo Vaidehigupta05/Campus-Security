@@ -43,3 +43,11 @@ Thumbs.db
 
 # Logs
 *.log
+# Generated security evidence
+storage/snapshots/
+
+# Downloaded research videos and generated previews
+samples/*.avi
+samples/*annotated*.mp4
+samples/epfl_first_frame.jpg
+samples/frame_*.jpg

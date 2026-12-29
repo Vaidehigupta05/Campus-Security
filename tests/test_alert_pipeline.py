@@ -139,3 +139,26 @@ def test_invalid_snapshot_rejected(tmp_path):
             [sample_event()],
             frame=np.array([]),
         )
+def test_duplicate_cooldown_persists_after_restart(tmp_path):
+    db_path = tmp_path / "alerts.db"
+    snapshot_dir = tmp_path / "snapshots"
+
+    first_pipeline = AlertPipeline(
+        db_path=db_path,
+        snapshot_dir=snapshot_dir,
+        cooldown_seconds=10,
+    )
+
+    first = first_pipeline.process_events([sample_event()])
+
+    second_pipeline = AlertPipeline(
+        db_path=db_path,
+        snapshot_dir=snapshot_dir,
+        cooldown_seconds=10,
+    )
+
+    second = second_pipeline.process_events([sample_event()])
+
+    assert len(first) == 1
+    assert len(second) == 0
+    assert len(second_pipeline.get_alerts()) == 1
