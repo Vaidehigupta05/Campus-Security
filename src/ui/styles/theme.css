@@ -1,0 +1,140 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #101722;
+    --surface: #192432;
+    --surface-2: #202e3e;
+    --border: #2b3949;
+    --text: #edf2f7;
+    --muted: #91a1b4;
+    --accent: #65d6c0;
+    --danger: #e36d75;
+    --warning: #e9b86c;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+.stApp {
+    background: var(--bg);
+    color: var(--text);
+}
+
+[data-testid="stSidebar"] {
+    background: #141f2c;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] p {
+    color: var(--muted);
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1500px;
+}
+
+h1, h2, h3 {
+    color: var(--text);
+    letter-spacing: -0.5px;
+}
+
+p, label {
+    color: var(--muted);
+}
+
+[data-testid="stMetric"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted);
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text);
+}
+
+[data-testid="stMetricDelta"] {
+    color: var(--accent);
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: var(--border);
+    border-radius: 12px;
+}
+
+.stButton > button {
+    background: var(--accent);
+    color: #10212a;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    min-height: 40px;
+}
+
+.stButton > button:hover {
+    background: #82e5d1;
+    color: #10212a;
+    border: none;
+}
+
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+hr {
+    border-color: var(--border);
+}
+
+.cs-muted {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.cs-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.cs-status {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.cs-danger {
+    color: var(--danger);
+    font-weight: 600;
+}
+
+.cs-warning {
+    color: var(--warning);
+    font-weight: 600;
+}
+
+[data-testid="stFileUploader"] {
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    padding: 12px;
+}
