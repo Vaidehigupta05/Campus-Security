@@ -1,9 +1,3 @@
-cd /d D:\CampusSecurity\Campus_Intrusion && python -c "from pathlib import Path; Path('README.md').write_text('''# Campus Security — AI-Driven Campus Intrusion Detection System
-
-A modular, security-hardened final-year computer vision and surveillance engineering project built for real-time person tracking, restricted-zone intrusion analysis, alert management, and edge deployment on **NVIDIA Jetson Nano (4GB)**.
-
----
-
 ## Key Features
 
 - **Real-Time Analytics & Behavioral Rules (`src/analytics/`)**:
